@@ -1,0 +1,30 @@
+body {
+            background-color: rgb(255, 220, 234);
+        }
+        
+#albumContainer .card {
+    background-color: cornsilk;
+    border: 1px solid#f5dce8;
+}
+
+.h2{
+    font-style: italic;
+    align-items: center;
+}
+.spinner-overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(3px);
+
+    z-index: 9999;
+}
